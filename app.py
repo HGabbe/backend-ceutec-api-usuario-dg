@@ -24,7 +24,7 @@ def index():
 def listar_usuarios():
     try:
         cursor = db.obtener_cursor()
-        cursor.execute("SELECT idemp, usuario, clave, estado FROM usuario")
+        cursor.execute("SELECT idemp, usuario, clave, estado FROM USUARIO")
         datos = cursor.fetchall()
         usuario = [{
             'idemp': fila[0],
@@ -47,7 +47,7 @@ def listar_usuarios():
 def leer_usuario_by_id(id):
     try:
         cursor= db.obtener_cursor()
-        cursor.execute('SELECT idemp, usuario, clave, estado FROM usuario where idemp=%s',(id,))
+        cursor.execute('SELECT idemp, usuario, clave, estado FROM USUARIO where idemp=%s',(id,))
         datos=cursor.fetchone()
         if datos !=None:
             return {
