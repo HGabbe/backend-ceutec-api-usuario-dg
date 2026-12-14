@@ -16,8 +16,8 @@ class ConexionDB:
                 user=self.user,
                 password=self.password,
                 db=self.db,
-                cursorclass=pymysql.cursors.Cursor
-                port=self.port,
+                cursorclass=pymysql.cursors.Cursor,
+                port=self.port
             )
         return self.conexion
 
